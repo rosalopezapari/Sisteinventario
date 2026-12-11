@@ -1,5 +1,9 @@
 
 def consultar_historial_asignaciones():
+    print("""
+    ========================================
+    ==== CONSULTAR HISTORIAL DEL EQUIPO ====
+    ========================================""")
     codigo = input("Código del equipo: ")
     responsable = input("Nombre del responsable: ")
     ubicacion = input("Ubicación: ")
@@ -8,10 +12,3 @@ def consultar_historial_asignaciones():
     return codigo, responsable, ubicacion, fecha
 
 
-asignacion = consultar_historial_asignaciones()
-
-print("--- HISTORIAL DE ASIGNACIONES ---")
-print("Código:", asignacion[0])
-print("Responsable:", asignacion[1])
-print("Ubicación:", asignacion[2])
-print("Fecha:", asignacion[3])

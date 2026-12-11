@@ -1,5 +1,9 @@
 
 def configurar_horario_reportes():
+    print("""
+    =========================================
+    ==== CONFIGURAR HORARIO DE RERPORTES ====
+    =========================================""")
     fecha = input("Fecha del reporte: ")
     hora = input("Hora del reporte: ")
     frecuencia = input("Frecuencia (diario/semanal): ")
@@ -7,9 +11,3 @@ def configurar_horario_reportes():
     return fecha, hora, frecuencia
 
 
-horario = configurar_horario_reportes()
-
-print("--- HORARIO DE REPORTES ---")
-print("Fecha:", horario[0])
-print("Hora:", horario[1])
-print("Frecuencia:", horario[2])

@@ -1,5 +1,10 @@
 
 def consultar_equipos():
+    print("""
+        =======================================
+        ==== CONSULTAR EQUIPOS REGISTRADOS ====
+        =======================================""")
+     
     codigo = input("Código del equipo: ")
     marca = input("Marca: ")
     modelo = input("Modelo: ")
@@ -8,10 +13,3 @@ def consultar_equipos():
     return codigo, marca, modelo, ubicacion
 
 
-equipo = consultar_equipos()
-
-print("--- CONSULTA DE EQUIPO ---")
-print("Código:", equipo[0])
-print("Marca:", equipo[1])
-print("Modelo:", equipo[2])
-print("Ubicación:", equipo[3])
